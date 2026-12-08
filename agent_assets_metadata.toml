@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "VY1e5kO-iuxX0oddUjLrm"
+uri = "file://public/images/commercial-building.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "0BafrWwdyTiT9pSeOkSGQ"
+uri = "file://public/images/project-addition-houston.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "fVhZ8xAFEmPZ_3kjOPw0a"
+uri = "file://public/projects/west_university_brick.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "CUIe4R2NES-Cui3B7dRi5"
+uri = "file://public/images/project-bedroom-bath.png"
+type = "image"
+title = "generated_image"
